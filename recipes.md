@@ -2,6 +2,8 @@
 
 ppm as CaCO3, Mg / Ca / KH. Order: tap first, then ZeroWater, then drops, stir. Drops are 2 ppm per drop in 1 litre, from the bottles in `bottles.md`.
 
+**Amounts only work for the tap named in the row.** Other city? See `your-tap.md`, or use a ZeroWater only row.
+
 ## Jasper's Roasted Oolong (main recipe, since 22 Dec 2026)
 
 Target **24 / 28 / 35**. For roasted oolong. For pu-erh and other dark tea it is an untested starting point.

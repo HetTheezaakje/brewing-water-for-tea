@@ -4,13 +4,15 @@ DIY water recipes for tea: tap water diluted with ZeroWater, plus a few drops fr
 
 ## Start here
 
+**First: which tap water do you have?** It differs per city, and so do the amounts. Eindhoven, Nijmegen centre and Amsterdam are worked out here. Anywhere else: look up your water with `your-tap.md`, or let Claude do it for you.
+
 Main recipe: **Jasper's Roasted Oolong**, 24 / 28 / 35. Amounts for Eindhoven tap, 500 ml:
 
 1. Jug on the scale, tare. Tap water to **140 g**.
 2. ZeroWater to **500 g**.
 3. Add **5 Mg + 1 Ca** drops, then stir.
 
-Another city? Tap water differs, so the amounts do too: see `recipes.md`.
+Nijmegen, or ZeroWater only: see `recipes.md`.
 
 You need: a ZeroWater jug, a 0.01 g scale, a TDS meter, and Mg and Ca dropper bottles (make them with `bottles.md`).
 
@@ -20,6 +22,7 @@ You need: a ZeroWater jug, a 0.01 g scale, a TDS meter, and Mg and Ca dropper bo
 | --- | --- |
 | `recipes.md` | All tea recipes, per tap, and how to tune them |
 | `bottles.md` | Making the dropper bottles, from buying the minerals to checking the drops |
+| `your-tap.md` | **Other city? Start here:** look up your tap water and work out your amounts |
 | `eindhoven-tap.md`, `nijmegen-tap.md`, `amsterdam-tap.md` | What is in the tap water per city |
 | `observations.md` | Shared log of tastings and comparisons |
 | `measurements.md` | TDS readings |
@@ -28,7 +31,7 @@ You need: a ZeroWater jug, a 0.01 g scale, a TDS meter, and Mg and Ca dropper bo
 
 ## Add your own
 
-Open the Issues tab, choose "New issue" and fill in the recipe or observation form. No Git needed, only a free GitHub account. See `CONTRIBUTING.md`.
+Open the Issues tab, choose "New issue" and fill in the recipe, observation or tap water form. No Git needed, only a free GitHub account. See `CONTRIBUTING.md`.
 
 ## Good to know
 

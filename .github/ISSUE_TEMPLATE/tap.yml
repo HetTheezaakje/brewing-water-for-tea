@@ -1,0 +1,18 @@
+name: My tap water
+description: Share your tap water numbers, or ask someone to look them up
+title: "Tap water: "
+body:
+  - type: input
+    id: city
+    attributes: {label: "City or area", description: "No street or full address, this is public."}
+    validations: {required: true}
+  - type: input
+    id: company
+    attributes: {label: "Water company and pumping station", placeholder: "Vitens, Heumensoord (or unknown)"}
+  - type: dropdown
+    id: ask
+    attributes: {label: "What do you need?", options: ["Please look up my water", "I have the numbers below"]}
+    validations: {required: true}
+  - type: textarea
+    id: numbers
+    attributes: {label: "Numbers, if you have them", description: "Magnesium, calcium and bicarbonate in mg/L, date and link to the report, and your plain tap TDS"}

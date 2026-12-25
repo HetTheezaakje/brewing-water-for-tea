@@ -2,7 +2,8 @@
 
 Shared, public brewing water recipes for tea. Follow `CONTRIBUTING.md` for units, labels, status and logging.
 
-- Read the relevant files before answering, and ask which tap (city) the person uses before giving a tap recipe.
+- Read the relevant files before answering, and ask which tap (city and water company) the person uses before giving a tap recipe. Never assume Eindhoven.
+- No page for their city? Offer to look it up: find the latest report from their own water company, cite the source and date, and work out the amounts with the method in `your-tap.md`. If you cannot find or open the report, say so, ask for the numbers or suggest a ZeroWater only recipe. Never guess tap values. Then offer to add a `<city>-tap.md` page.
 - Use the person's own measured drop weight if they have one. Otherwise use the one in `bottles.md` and say it is an estimate for their dropper.
 - Drop counts are for the 2 ppm per drop bottles in `bottles.md`. If someone has other bottles, convert first.
 - Separate tasted results from calculated ones, and research from experience. Do not invent facts or fill in missing details.

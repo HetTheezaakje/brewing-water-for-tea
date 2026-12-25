@@ -4,7 +4,7 @@ Everyone who brews tea with these waters can add recipes, measurements and tasti
 
 ## Two ways to add something
 
-- **Easy, no Git needed:** open the Issues tab, choose "New issue" and fill in the recipe or observation form. A maintainer copies it into the files.
+- **Easy, no Git needed:** open the Issues tab, choose "New issue" and fill in the recipe, observation or tap water form. A maintainer copies it into the files.
 - **Directly:** edit the file and open a pull request. Put one recipe or one session in each pull request.
 
 Observations go in `observations.md`, recipes in `recipes.md`, tap water data in a file per city (`<city>-tap.md`), and TDS readings in `measurements.md`.
