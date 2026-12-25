@@ -4,7 +4,7 @@ DIY water recipes for tea: tap water diluted with ZeroWater, plus a few drops fr
 
 ## Start here
 
-**First: which tap water do you have?** It differs per city, and so do the amounts. Eindhoven, Nijmegen centre and Amsterdam are worked out here. Anywhere else: look up your water with `your-tap.md`, or let Claude do it for you.
+**First: which tap water do you have?** It differs per city, and so do the amounts. Eindhoven, Nijmegen centre and Amsterdam are worked out here. Anywhere else: look up your water with `your-tap.md`, or let an AI assistant do it for you.
 
 Main recipe: **Jasper's Roasted Oolong**, 24 / 28 / 35. Amounts for Eindhoven tap, 500 ml:
 
@@ -28,6 +28,7 @@ You need: a ZeroWater jug, a 0.01 g scale, a TDS meter, and Mg and Ca dropper bo
 | `measurements.md` | TDS readings |
 | `research.md` | What studies say about tea water, with sources |
 | `CONTRIBUTING.md` | How to add something |
+| `AGENTS.md` | Instructions for any AI assistant that works with this repo |
 
 ## Add your own
 

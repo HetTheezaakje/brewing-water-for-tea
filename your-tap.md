@@ -6,13 +6,13 @@ Already done: Eindhoven (`eindhoven-tap.md`), Nijmegen centre (`nijmegen-tap.md`
 
 Can't find your numbers? Use a "ZeroWater only" row in `recipes.md`. It works anywhere, because it uses no tap water. It does need the KH bottle.
 
-## Option 1: let Claude do it
+## Option 1: let an AI assistant do it
 
-Open this repo with Claude, or give it the link, and ask:
+Any assistant that can search the web works (Claude, ChatGPT, Gemini and so on). Give it the link to this repo and ask:
 
-> My tap water is from [city and postcode area, water company]. Look up the latest water quality report, and work out Jasper's Roasted Oolong for my tap, following your-tap.md. Show the source.
+> Read AGENTS.md, your-tap.md and recipes.md in https://github.com/HetTheezaakje/brewing-water-for-tea. My tap water is from [city and postcode area, water company]. Look up the latest water quality report, and work out Jasper's Roasted Oolong for my tap with the method in your-tap.md. Show the source and date.
 
-Check that the source is your own water company and your own area. Is Claude unable to open the report? Paste the numbers in.
+AI assistants can make up numbers. Open the source and check that it is your own water company, your own area, and the same numbers. If the assistant can't open the report or this repo, paste in the text.
 
 ## Option 2: ask here
 
