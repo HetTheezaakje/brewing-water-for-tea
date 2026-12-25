@@ -1,0 +1,27 @@
+name: Recipe
+description: Share a water recipe
+title: "Recipe: "
+body:
+  - type: input
+    id: use
+    attributes: {label: "For which tea?"}
+    validations: {required: true}
+  - type: input
+    id: water
+    attributes: {label: "Mg / Ca / KH (ppm as CaCO3)", placeholder: "24 / 28 / 35, or unknown"}
+    validations: {required: true}
+  - type: input
+    id: tap
+    attributes: {label: "Tap: city and water company", placeholder: "Nijmegen, Vitens (or: none, ZeroWater only)"}
+    validations: {required: true}
+  - type: textarea
+    id: amounts
+    attributes: {label: "Amounts", description: "Grams, plus drops and your drop weight if you know it. Say so if your bottles are not the ones from bottles.md"}
+    validations: {required: true}
+  - type: dropdown
+    id: status
+    attributes: {label: "Status", options: ["Calculated", "Made", "Tasted"]}
+    validations: {required: true}
+  - type: textarea
+    id: notes
+    attributes: {label: "Notes", description: "TDS, taste, source. Do not add personal details, this is public."}

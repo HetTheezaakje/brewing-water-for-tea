@@ -1,0 +1,25 @@
+name: Observation
+description: Share a tea session, tasting or measurement
+title: "Observation: "
+body:
+  - type: input
+    id: what
+    attributes: {label: "Which tea?"}
+    validations: {required: true}
+  - type: input
+    id: water
+    attributes: {label: "Water used", description: "Recipe name or Mg / Ca / KH, and TDS if measured"}
+    validations: {required: true}
+  - type: input
+    id: tap
+    attributes: {label: "Tap: city and water company", placeholder: "Nijmegen, Vitens (or: none, ZeroWater only)"}
+  - type: textarea
+    id: brew
+    attributes: {label: "How you brewed it", description: "Gaiwan, pot or cup, grams of leaf, ml of water, temperature, time. Unknown is fine."}
+  - type: textarea
+    id: noticed
+    attributes: {label: "What did you notice?", description: "In your own words. Do not add personal details, this is public."}
+    validations: {required: true}
+  - type: dropdown
+    id: blind
+    attributes: {label: "Blind tasting?", options: ["No", "Yes", "Not a tasting"]}
