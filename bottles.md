@@ -52,7 +52,7 @@ Other bottle sizes (same strength):
 
 Droppers can differ clearly from each other, even at the same strength, so do this once for every bottle, and again if you change the dropper tip.
 
-1. Put a small, sturdy cup (ceramic works well) in the centre of the scale and tare. Do not lift it until you are done.
+1. Put a small but heavy cup (ceramic, not thin plastic) in the centre of the scale and tare. Do not lift it until you are done. In one side-by-side test, the same 25 drops read about 15% lower in a light plastic cup than in a ceramic one. Use the same cup for every bottle.
 2. Hold the bottle straight upside down and let 20 separate drops fall in, at a calm, steady pace.
 3. Write down the weight. Tare and repeat: the two results should be within about 0.05 g. If not, do a third.
 4. Look up your average weight:
