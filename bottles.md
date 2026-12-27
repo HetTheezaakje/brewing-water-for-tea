@@ -25,6 +25,8 @@ You also need:
 
 ## 2. Fill one bottle at a time
 
+Weighing small amounts? Read "First: weigh accurately" in step 3 before you start.
+
 1. Write the label (Mg, Ca or KH) and the date on **both bottle and lid** first.
 2. Put the empty, open bottle on the scale and tare to 0.00 g.
 3. Add the mineral until the scale shows the first number below.
@@ -48,11 +50,29 @@ Other bottle sizes (same strength):
 
 ## 3. Calibrate your droppers
 
+### First: weigh accurately
+
+Small 0.01 g scales can read low when there is very little weight on them and you add tiny amounts. In one side-by-side test, the same 25 drops read about 15% lower in a light plastic cup than in a ceramic one.
+
+1. **Put enough weight on the scale.** Use a heavy container such as a ceramic cup, not thin plastic. Stay under the maximum printed on the scale.
+2. Scale on a hard, level surface, away from draughts. Switch it on and let it settle.
+3. Cup in the centre, tare, and do not lift or move it until you are done.
+4. Add at a steady pace, wait until the number stands still, then read it.
+5. Do it twice. If the results clearly differ, do a third.
+
+**Cross-check with a second scale** (for example your bigger 0.1 g pour-over scale):
+
+1. Weigh the same heavy item, such as the full ceramic cup, on both. They should agree within about 0.1 to 0.2 g.
+2. Check a small weight too: tare the cup on the 0.01 g scale and add a clean coin. A 1 euro coin is 7.50 g and a 1 cent coin 2.30 g (official weights; worn coins differ slightly).
+3. If they disagree, recalibrate the 0.01 g scale with a proper calibration weight, following its manual, and check again.
+
+The bigger scale is a check on the total only. It is too coarse to weigh drops or small amounts of mineral.
+
 ### Weigh 20 drops
 
 Droppers can differ clearly from each other, even at the same strength, so do this once for every bottle, and again if you change the dropper tip.
 
-1. Put a small but heavy cup (ceramic, not thin plastic) in the centre of the scale and tare. Do not lift it until you are done. In one side-by-side test, the same 25 drops read about 15% lower in a light plastic cup than in a ceramic one. Use the same cup for every bottle.
+1. Put a small but heavy cup (ceramic, not thin plastic) in the centre of the scale and tare. Do not lift it until you are done. Use the same cup for every bottle.
 2. Hold the bottle straight upside down and let 20 separate drops fall in, at a calm, steady pace.
 3. Write down the weight. Tare and repeat: the two results should be within about 0.05 g. If not, do a third.
 4. Look up your average weight:
