@@ -21,7 +21,7 @@ You need: a ZeroWater jug, a 0.01 g scale, a TDS meter, and Mg and Ca dropper bo
 | File | What is in it |
 | --- | --- |
 | `recipes.md` | All tea recipes, per tap, and how to tune them |
-| `bottles.md` | Making the dropper bottles, from buying the minerals to checking the drops |
+| `bottles.md` | Making the dropper bottles, from buying the minerals to calibrating the droppers |
 | `your-tap.md` | **Other city? Start here:** look up your tap water and work out your amounts |
 | `eindhoven-tap.md`, `nijmegen-tap.md`, `amsterdam-tap.md` | What is in the tap water per city |
 | `observations.md` | Shared log of tastings and comparisons |

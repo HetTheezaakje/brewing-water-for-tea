@@ -46,14 +46,51 @@ Other bottle sizes (same strength):
 | Ca | 1.21 g, 30.00 g | 2.01 g, 50.00 g |
 | KH | 1.72 g, 30.00 g | 2.86 g, 50.00 g |
 
-## 3. Check your drops
+## 3. Calibrate your droppers
 
-Droppers differ, so do this once per bottle.
+### Weigh 20 drops
 
-1. Put a small cup on the scale and tare.
-2. Hold the bottle upside down and let 20 drops fall in.
-3. Read the weight. **Target 1.40 g; 1.33 to 1.47 g is fine.**
-4. Outside that? New drop count = listed count x 1.40 / your weight. Example: 1.60 g and 9 drops listed gives 9 x 1.40 / 1.60 = 8 drops.
+Droppers can differ clearly from each other, even at the same strength, so do this once for every bottle, and again if you change the dropper tip.
+
+1. Put a small, sturdy cup (ceramic works well) in the centre of the scale and tare. Do not lift it until you are done.
+2. Hold the bottle straight upside down and let 20 separate drops fall in, at a calm, steady pace.
+3. Write down the weight. Tare and repeat: the two results should be within about 0.05 g. If not, do a third.
+4. Look up your average weight:
+
+| 20 drops weigh | ppm per drop in 1 L | in 500 ml | in 250 ml |
+| --- | --- | --- | --- |
+| 1.20 g | 1.7 | 3.4 | 6.9 |
+| 1.30 g | 1.9 | 3.7 | 7.4 |
+| **1.40 g (target)** | **2.0** | **4.0** | **8.0** |
+| 1.50 g | 2.1 | 4.3 | 8.6 |
+| 1.60 g | 2.3 | 4.6 | 9.1 |
+| 1.70 g | 2.4 | 4.9 | 9.7 |
+| 1.80 g | 2.6 | 5.1 | 10.3 |
+
+In between: ppm per drop in 1 L = 2 x weight / 1.40. For 500 ml take that x 2, for 250 ml x 4. This only holds for bottles made at the 2 ppm per drop strength.
+
+### Write it on the bottle
+
+Label, date, 20-drop weight, and ppm per drop for the volume you brew most. Example: "Mg, 1.60 g, 9.1 ppm per drop in 250 ml".
+
+### Adjust the recipe
+
+1.33 to 1.47 g: use the listed drop counts. Outside that: new drop count = listed count x 1.40 / your weight. Example: 1.60 g and 9 drops listed gives 9 x 1.40 / 1.60 = 8 drops.
+
+A heavy or light drop does not mean the bottle was made wrong. The drop weight tests the dropper, not the strength.
+
+### Optional: TDS reference cup
+
+This checks the strength, and gives you a reading to compare the next batch with.
+
+1. Clean cup on the scale, tare, ZeroWater (reading 000) to 200.00 g.
+2. Add 10 drops from one bottle. Write down the weight they added (target 0.70 g).
+3. Stir well, then measure. Note the salt, weight and reading.
+4. Use fresh ZeroWater and a clean cup for each bottle.
+
+At 0.70 g the cup holds about 100 ppm as CaCO3, but the meter will not show exactly 100: each salt reads differently, roughly 100 to 135 (estimate). Compare only with your own earlier cup of the **same salt** and about the same added weight.
+
+**Never put the meter in the concentrate itself.** It is far too strong for a useful reading, and residue on the probe spoils the next one.
 
 ## 4. Use them
 
@@ -75,4 +112,4 @@ Droppers differ, so do this once per bottle.
 - **Kaliumbicarbonaat** instead of Natriumbicarbonaat (baking soda): it buffers the same way and adds no sodium. Expected to taste the same (theory, no blind test yet).
 - For weighing: 1 g of concentrate adds about 28.5 ppm to 1 litre.
 
-**Status:** strengths are calculated. An Mg bottle at this strength has been made and dropped 1.35 g per 20 drops, within range. Ca and KH at this strength have not been made yet.
+**Status:** strengths are calculated. An Mg bottle at this strength has been made and dropped 1.35 g per 20 drops, within range. Ca has been made too, but its strength has not been checked with a TDS cup yet. KH at this strength has not been made yet.
