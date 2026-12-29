@@ -23,9 +23,11 @@ Plain tap TDS: estimated reading about 250 (from conductivity, using Eindhoven's
 
 ## Recipes (per 1 L, tap first, then ZeroWater, then drops)
 
+The current dark tea recipe (26 / 40 / 44, since 29 Dec 2026) is in `recipes.md`, with Amsterdam amounts. The shou rows below are the earlier, lighter version.
+
 | Recipe | Target | Tap to | ZeroWater to | Mg to | Ca to | TDS (est.) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Shou (= dark tea target) | 25 / 30 / 32 | 200 g | 1000 g | 1000.64 g | 1000.96 g | about 85 |
+| Shou (earlier version) | 25 / 30 / 32 | 200 g | 1000 g | 1000.64 g | 1000.96 g | about 85 |
 | Aged sheng | 25 / 30 / 25 | 160 g | 1000 g | 1000.69 g | 1001.15 g | about 80 |
 | No bottles, shou | 9 / 26 / 40 | 250 g | 1000 g | none | none | about 65 |
 | No bottles, lighter | 7 / 21 / 32 | 200 g | 1000 g | none | none | about 50 |
@@ -34,7 +36,7 @@ Drops instead of weighing (Mg / Ca):
 
 | Recipe | Per 500 ml (100 / 80 g tap) | Per 1 L |
 | --- | --- | --- |
-| Shou | 5 / 2 | 9 / 5 |
+| Shou (earlier version) | 5 / 2 | 9 / 5 |
 | Aged sheng | 5 / 3 | 10 / 7 |
 
 - Station spread (Leiduin vs Weesperkarspel) moves the result by about 1 to 2 ppm at these tap shares. Ignore it.
@@ -43,7 +45,7 @@ Drops instead of weighing (Mg / Ca):
 
 ## Why these targets (theory, not tested)
 
-- Shou uses the existing dark-tea target (25 / 30 / 32), which came from one roasted oolong tasting, not from shou itself.
+- The earlier shou version uses the old dark-tea target (25 / 30 / 32), which came from one roasted oolong tasting, not from shou itself.
 - Aged sheng gets KH 25 instead of 32: raw pu-erh lost aroma and gained bitterness with more Ca and TDS (Zhao et al. 2026), and bicarbonate lowers aroma (Zhang et al. 2025). Both studies, but on young pu-erh and green tea, not aged sheng. See `research.md`.
 - The no-bottle blends have little Mg and more KH than GH. Probably fine for robust shou; expect a thinner, more muted cup for sheng. Useful when travelling.
 

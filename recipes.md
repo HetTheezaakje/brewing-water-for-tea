@@ -6,7 +6,7 @@ ppm as CaCO3, Mg / Ca / KH. Order: tap first, then ZeroWater, then drops, stir. 
 
 ## Jasper's Roasted Oolong (main recipe, since 22 Dec 2026)
 
-Target **24 / 28 / 35**. For roasted oolong. For pu-erh and other dark tea it is an untested starting point.
+Target **24 / 28 / 35**. For roasted oolong. For pu-erh and other dark tea, see "Dark tea" below.
 
 | Tap | Batch | Tap to | ZeroWater to | Drops | Result | Status |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -31,6 +31,24 @@ Weighing the concentrate for 1 L (tare the jug once, cumulative readings):
 - No drops: Eindhoven gives about 5 / 24 / 34, Nijmegen about 9 / 43 / 31. Untested.
 - Tried on 24 Dec 2026 with more tap and Ca (about 21 / 48 / 57): maybe closer to spring water in texture, but less clarity and worse overall.
 
+## Dark tea: shou, aged pu-erh, heicha (since 29 Dec 2026)
+
+Target **26 / 40 / 44**. Fuller than the roasted oolong water.
+
+| Tap | Batch | Tap to | ZeroWater to | Drops | Result | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Eindhoven | 500 ml | 180 g | 500 g | 5 Mg + 2 Ca | 27 / 38 / 44 | Tasted once |
+| Eindhoven | 1 L | 360 g | 1000 g | 10 Mg + 5 Ca | 27 / 40 / 44 | Calculated |
+| Nijmegen centre | 500 ml | 160 g | 500 g | 4 Mg + 4 KH | 24 / 41 / 45 | Calculated |
+| Nijmegen centre | 1 L | 315 g | 1000 g | 9 Mg + 8 KH | 26 / 40 / 44 | Calculated |
+| Amsterdam | 500 ml | 140 g | 500 g | 4 Mg + 3 Ca | 26 / 41 / 45 | Calculated |
+| Amsterdam | 1 L | 275 g | 1000 g | 8 Mg + 6 Ca | 25 / 41 / 44 | Calculated |
+| None, ZeroWater only | 500 ml | none | 500 g | 6 Mg + 10 Ca + 11 KH | 24 / 40 / 44 | Calculated |
+| None, ZeroWater only | 1 L | none | 1000 g | 13 Mg + 20 Ca + 22 KH | 26 / 40 / 44 | Calculated |
+
+- **Tasted:** Liu Bao, 29 Dec 2026: smooth and good texture. Not yet tasted with shou or aged pu-erh.
+- Expected TDS for Eindhoven: about 83 (estimate).
+
 ## Light tea
 
 Target 12 / 16 / 16. Calculated, not tasted.
@@ -42,7 +60,7 @@ Target 12 / 16 / 16. Calculated, not tasted.
 | Nijmegen centre | 500 ml | 75 g | 500 g | 2 Mg | 12 / 19 / 14 |
 | Nijmegen centre | 1 L | 150 g | 1000 g | 4 Mg | 12 / 19 / 14 |
 
-## Shou and aged sheng (Amsterdam tap)
+## Lighter water for aged sheng (Amsterdam tap)
 
 Calculated, not tasted. See `amsterdam-tap.md`.
 

@@ -12,7 +12,9 @@ Main recipe: **Jasper's Roasted Oolong**, 24 / 28 / 35. Amounts for Eindhoven ta
 2. ZeroWater to **500 g**.
 3. Add **5 Mg + 1 Ca** drops, then stir.
 
-Nijmegen, or ZeroWater only: see `recipes.md`.
+For shou, aged pu-erh and heicha there is a fuller **dark tea** water, 26 / 40 / 44. Eindhoven tap, 500 ml: tap to **180 g**, ZeroWater to **500 g**, then **5 Mg + 2 Ca** drops.
+
+Nijmegen, Amsterdam (dark tea), or ZeroWater only: see `recipes.md`.
 
 You need: a ZeroWater jug, a 0.01 g scale, a TDS meter, and Mg and Ca dropper bottles (make them with `bottles.md`).
 
