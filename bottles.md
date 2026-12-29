@@ -1,6 +1,6 @@
 # Making the dropper bottles (recommended version)
 
-Three bottles, each one mineral in ZeroWater. **One drop adds 2 ppm to 1 litre** (4 ppm to 500 ml, 8 ppm to 250 ml). All drop counts in this repo use this strength.
+Three bottles, each one mineral in ZeroWater. **One drop adds 2 ppm to 1 litre** (4 ppm to 500 ml, 8 ppm to 250 ml). That is for a 0.070 g drop. Droppers differ, so recipes give ppm to add, not drop counts.
 
 Using tap water? Then you only need **Mg** and **Ca** (in Nijmegen centre only Mg for the main recipe). **KH** is for recipes with ZeroWater only.
 
@@ -93,9 +93,11 @@ In between: ppm per drop in 1 L = 2 x weight / 1.40. For 500 ml take that x 2, f
 
 Label, date, 20-drop weight, and ppm per drop for the volume you brew most. Example: "Mg, 1.60 g, 9.1 ppm per drop in 250 ml".
 
-### Adjust the recipe
+### From ppm to drops
 
-1.33 to 1.47 g: use the listed drop counts. Outside that: new drop count = listed count x 1.40 / your weight. Example: 1.60 g and 9 drops listed gives 9 x 1.40 / 1.60 = 8 drops.
+Recipes say how many ppm to add. Drops = ppm to add / ppm per drop of your bottle in your batch size.
+
+Example: add 19 ppm Mg to 500 ml. Your 20 drops weigh 1.60 g, so 4.6 ppm per drop in 500 ml: 19 / 4.6 = 4 drops.
 
 A heavy or light drop does not mean the bottle was made wrong. The drop weight tests the dropper, not the strength.
 

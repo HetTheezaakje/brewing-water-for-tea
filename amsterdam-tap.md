@@ -21,7 +21,7 @@ Mg / Ca / KH about **34 / 105 / 159**. Same catch as Eindhoven: KH is higher tha
 
 Plain tap TDS: estimated reading about 250 (from conductivity, using Eindhoven's 250 µS/cm = 124 reading). Measure it, stirred, and use that as the reference.
 
-## Recipes (per 1 L, tap first, then ZeroWater, then drops)
+## Recipes (per 1 L, tap first, then ZeroWater, then minerals)
 
 The current dark tea recipe (26 / 40 / 44, since 29 Dec 2026) is in `recipes.md`, with Amsterdam amounts. The shou rows below are the earlier, lighter version.
 
@@ -32,12 +32,12 @@ The current dark tea recipe (26 / 40 / 44, since 29 Dec 2026) is in `recipes.md`
 | No bottles, shou | 9 / 26 / 40 | 250 g | 1000 g | none | none | about 65 |
 | No bottles, lighter | 7 / 21 / 32 | 200 g | 1000 g | none | none | about 50 |
 
-Drops instead of weighing (Mg / Ca):
+The Mg and Ca readings are for bottles made at the strength in `bottles.md`. Using drops? Work out your own count from the ppm to add (see `recipes.md`):
 
-| Recipe | Per 500 ml (100 / 80 g tap) | Per 1 L |
-| --- | --- | --- |
-| Shou (earlier version) | 5 / 2 | 9 / 5 |
-| Aged sheng | 5 / 3 | 10 / 7 |
+| Recipe | For 500 g: tap to | For 1000 g: tap to | Add (ppm) |
+| --- | --- | --- | --- |
+| Shou (earlier version) | 100 g | 200 g | Mg 18, Ca 9 |
+| Aged sheng | 80 g | 160 g | Mg 20, Ca 13 |
 
 - Station spread (Leiduin vs Weesperkarspel) moves the result by about 1 to 2 ppm at these tap shares. Ignore it.
 - TDS estimates: tap reading x tap share, plus about 1.2 per ppm of Mg or Ca added. Rescale once the plain tap is measured.

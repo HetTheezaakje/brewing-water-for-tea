@@ -12,8 +12,8 @@ Observations go in `observations.md`, recipes in `recipes.md`, tap water data in
 ## Conventions
 
 - Water is written as ppm as CaCO3, in the order **Mg / Ca / KH**, for example 24 / 28 / 35.
-- Bottles are called **Mg**, **Ca** and **KH**. Drops mean 2 ppm per drop in 1 litre, as made in `bottles.md`. Used another strength? Say which.
-- **Give grams as well as drops.** Droppers differ. Weigh 20 drops of each bottle, divide by 20, and use your own drop weight. ppm per drop in 1 L = drop weight in g x 28.5. Step by step: `bottles.md`, step 3.
+- Bottles are called **Mg**, **Ca** and **KH**.
+- **Give grams of water and ppm to add, not drop counts.** Every dropper bottle is different. To convert your drops: weigh 20 drops of each bottle, divide by 20, and use your own drop weight. ppm per drop in 1 L = drop weight in g x 28.5. Step by step: `bottles.md`, step 3.
 - Give weights as cumulative scale readings: tare once, then "tap to 140 g, ZeroWater to 500 g".
 - **Always name the tap: city, water company and pumping station if you know it.** A tap recipe only works for that tap.
 - Stir before every TDS reading. Meters read each salt differently, so also give your plain tap reading.

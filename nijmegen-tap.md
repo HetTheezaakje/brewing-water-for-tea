@@ -26,13 +26,13 @@ Plain tap TDS: not measured. Expected about 140 to 160 (estimate). Measure it st
 
 This tap has more Ca than KH and little Mg, so tap and ZeroWater alone cannot hit 24 / 28 / 35.
 
-| Version | 500 ml: tap to, ZeroWater to, drops | Result | TDS (est.) |
+| Version | 500 ml: tap to, ZeroWater to, add | Result | TDS (est.) |
 | --- | --- | --- | --- |
-| **With drops (closest)** | 170 g, 500 g, 4 Mg | 25 / 43 / 31 | 69 |
-| No drops | 170 g, 500 g | 9 / 43 / 31 | 50 |
-| No drops, KH-matched | 195 g, 500 g | 10 / 50 / 35 | 58 |
+| **With Mg (closest)** | 170 g, 500 g, Mg 15 ppm | 24 / 43 / 31 | about 69 |
+| Nothing added | 170 g, 500 g | 9 / 43 / 31 | 50 |
+| Nothing added, KH-matched | 195 g, 500 g | 10 / 50 / 35 | 58 |
 
-- 1 L with drops: tap to 340 g, ZeroWater to 1000 g, 8 Mg drops.
+- 1 L with Mg: tap to 340 g, ZeroWater to 1000 g, add Mg 15 ppm.
 - Expect a bit more film-like feel than with Eindhoven tap, because of the extra Ca (theory, untested).
 - Light tea: see `recipes.md`.
 - Run the cold tap for a few seconds, longer in large buildings or when water has stood for days.

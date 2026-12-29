@@ -16,7 +16,7 @@ body:
     validations: {required: true}
   - type: textarea
     id: amounts
-    attributes: {label: "Amounts", description: "Grams, plus drops and your drop weight if you know it. Say so if your bottles are not the ones from bottles.md"}
+    attributes: {label: "Amounts", description: "Grams of tap and ZeroWater, plus the ppm of Mg, Ca and KH you added. Only know drops? Give your 20-drop weight and bottle strength too"}
     validations: {required: true}
   - type: dropdown
     id: status

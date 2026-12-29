@@ -17,7 +17,7 @@ Mg / Ca / KH = **19 / 84 / 123**. pH 7.65. Conductivity 250 µS/cm.
 
 Plain tap TDS: **124** (measured 13 Dec 2026, stirred). Use as the reference.
 
-- KH is higher than GH, so KH sets how much tap you can use. The tap brings all the KH, so no KH bottle is needed. Drops add the missing Mg and a little Ca.
+- KH is higher than GH, so KH sets how much tap you can use. The tap brings all the KH, so no KH bottle is needed. The Mg and Ca bottles add the missing Mg and a little Ca.
 - Run the cold tap a few seconds first. House pipes and standing water are not in the report.
 - The report is a quarterly average. If the tap drifts, the blend drifts with it.
 

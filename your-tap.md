@@ -39,16 +39,18 @@ Only a total hardness? 1 °dH = 17.8 ppm and 1 mmol/L = 100 ppm, but that is Mg 
 
 Tap per litre = share x 1000 g. Fill up with ZeroWater to 1000 g.
 
-**4. Work out the drops for 1 litre** (2 ppm per drop, `bottles.md`). Below zero means no drops.
+**4. Work out the ppm to add.** Below zero means add nothing.
 
-- Mg drops = (24 - share x your Mg) / 2
-- Ca drops = (28 - share x your Ca) / 2
+- Mg to add = 24 - share x your Mg
+- Ca to add = 28 - share x your Ca
 
-**Example, Eindhoven (19 / 84 / 123):** 35 / 123 = 0.28 and 52 / 103 = 0.50, so use 0.28. That is 280 g tap, then ZeroWater to 1000 g. Mg: (24 - 5.3) / 2 = 9 drops. Ca: (28 - 23.5) / 2 = 2 drops.
+**5. Turn that into drops of your own bottles.** Drops = ppm to add / ppm per drop in your batch size. Find your ppm per drop with `bottles.md`, step 3.
+
+**Example, Eindhoven (19 / 84 / 123):** 35 / 123 = 0.28 and 52 / 103 = 0.50, so use 0.28. That is 280 g tap, then ZeroWater to 1000 g. Mg: 24 - 5.3 = 19 ppm to add. Ca: 28 - 23.5 = 4 to 5 ppm to add.
 
 ## Good to know
 
-- Very soft tap (KH below 35)? Then the share comes out above 1. Use tap only and add drops, with KH drops = (35 - your KH) / 2.
+- Very soft tap (KH below 35)? Then the share comes out above 1. Use tap only and add minerals, with KH to add = 35 - your KH.
 - A water softener at home changes the water: it swaps calcium and magnesium for sodium. Use an unsoftened tap.
 - Measure your plain tap with a TDS meter, stirred, and note it. If it changes a lot later, your water may have changed too.
 - The result is calculated. Taste it, and share what you find.
